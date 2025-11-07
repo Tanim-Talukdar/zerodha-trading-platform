@@ -1,2 +1,1 @@
-# Zerodha
-Please try to implement the project on your own before proceeding to the lectures &amp; code.
+A simple React.js app using Context API and Bootstrap for UI, connected to a basic Express.js backend. It’s a first-time setup project demonstrating frontend-backend integration, state management with Context, and responsive design using Bootstrap.
